@@ -1,6 +1,6 @@
 # GBPUSD PHASE II - DATA RECEIPT & DIGEST
 
-Run: phase2_digest.py (python 3.12.14) at 2026-11-27 16:39:46 UTC. Input dir: `/workspace/GBPUSD`. Files found: 8.
+Run: phase2_digest.py (python 3.12.14) at 2026-11-27 16:49:38 UTC. Input dir: `/workspace/GBPUSD`. Files found: 8.
 
 ## MANIFEST
 
@@ -72,7 +72,7 @@ Timezone evidence (finest timeframe t100): UTC: session-open days (first bar aft
 
 ## CALIBRATION DIGEST
 
-(per-year tables shown for 2021+; full history incl. pre-2021 in receipt.json. Cost tiers for GBPUSD: base 0.0000, stress 0.0000 per unit = 0.10000/0.30000 pips, as % of avg bar range.)
+(per-year tables shown for 2021+; full history incl. pre-2021 in receipt.json. Cost tiers for GBPUSD: base 0.0002, stress 0.0003 per unit = 2.00000/3.00000 pips, as % of avg bar range.)
 
 ### d1 (reference bars/day ~n/a; ref ticks/day ~n/a (no tick file this run))
 
@@ -86,12 +86,12 @@ Timezone evidence (finest timeframe t100): UTC: session-open days (first bar aft
 
 | year | bars | days | bars/day | ticks/day | min/bar | avg rng | med rng | avg rng % | base % | stress % |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2021 | 132198 | 312 | 423.7 | 42371.0 | 2.0 | 0.00037 | 0.00033 | 0.03 | 2.71 | 8.13 |
-| 2022 | 237769 | 311 | 764.5 | 76453.0 | 1.17 | 0.00039 | 0.00034 | 0.03 | 2.54 | 7.61 |
-| 2023 | 173711 | 311 | 558.6 | 55856.0 | 1.67 | 0.00035 | 0.00031 | 0.03 | 2.88 | 8.63 |
-| 2024 | 180432 | 314 | 574.6 | 57462.0 | 1.65 | 0.00026 | 0.00023 | 0.02 | 3.85 | 11.54 |
-| 2025 | 187322 | 312 | 600.4 | 60039.0 | 1.65 | 0.00031 | 0.00027 | 0.02 | 3.27 | 9.8 |
-| 2026 | 202520 | 284 | 713.1 | 71310.0 | 1.33 | 0.00024 | 0.00021 | 0.02 | 4.12 | 12.35 |
+| 2021 | 132198 | 312 | 423.7 | 42371.0 | 2.0 | 0.00037 | 0.00033 | 0.03 | 54.2 | 81.31 |
+| 2022 | 237769 | 311 | 764.5 | 76453.0 | 1.17 | 0.00039 | 0.00034 | 0.03 | 50.74 | 76.11 |
+| 2023 | 173711 | 311 | 558.6 | 55856.0 | 1.67 | 0.00035 | 0.00031 | 0.03 | 57.56 | 86.34 |
+| 2024 | 180432 | 314 | 574.6 | 57462.0 | 1.65 | 0.00026 | 0.00023 | 0.02 | 76.91 | 115.36 |
+| 2025 | 187322 | 312 | 600.4 | 60039.0 | 1.65 | 0.00031 | 0.00027 | 0.02 | 65.3 | 97.95 |
+| 2026 | 202520 | 284 | 713.1 | 71310.0 | 1.33 | 0.00024 | 0.00021 | 0.02 | 82.33 | 123.49 |
 
 - hourly bar density (00-24, printed hours): 00:37437 01:43792 02:35585 03:30277 04:26525 05:32442 06:47209 07:61592 08:63051 09:55621 10:51157 11:52044 12:66207 13:79319 14:85513 15:75665 16:58578 17:48588 18:46163 19:41356 20:26846 21:13955 22:15379 23:19651
 - dead hours: none; top hours: 14,13,15,12,08,07
@@ -114,5 +114,5 @@ Timezone evidence (finest timeframe t100): UTC: session-open days (first bar aft
 - Gap threshold per timeframe = max(6h, 2.5x median inter-bar gap). Class: weekend = Thu/Fri/Sat -> Sun/Mon 40-80h (intraday DST-adjusted 48-50h: 49h + Sun-Fri UTC offset, 4h EDT / 5h EST); holiday = span covers a computed US federal holiday 1998-2026 (Good Friday via computus, observance shifts, + 2025-01-09); else UNEXPLAINED (each listed). Hole map: zero-bar dates in [first,last] excl. Saturdays + listed holidays.
 - Bad ticks (instrument-scaled, % of price): |dClose| > 1.5% of prev close (across_gap if gap > threshold), wick (H-L) > 2.5% of close, H or C == next session's reopen open (3dp) after such a gap (feed-contamination class). All flagged -> anomalies.csv; nothing deleted or fixed.
 - Cross-validation: same-timeframe overlap equality; t500 = groups of 5 consecutive t100 (all 5 phases swept from file start, exact OHLCV + span); t300 = groups of 3; t100/t750 vs groups of 100/750 t1 ticks (mid and bid); daily H/L of finest frame vs h4/d1 under BOTH day definitions: printed date and DST-aware session day (open 22:00 UTC EDT / 23:00 UTC EST); --synth-t500 builds t500 from t100 groups of 5 phase 0, marked SYNTHETIC (on XAUUSD native t500 matched phase 3, 375380/375380 exact, so synthetic phase-0 grid is not bit-identical to the native chart).
-- Digest: per-year bars/day, implied ticks/day = bars/day x tick size, median min/bar, avg/median range and % of close; cost ratio = spread / avg range (base 1e-05, stress 3e-05 per unit = 0.1/0.3 pips); hourly density on printed hours; Feb-Mar 2026 blowoff/crash metrics; weekend seam drift = reopen - prior close. Timezone: session-open first-bar hour histogram of finest timeframe vs the 21:00/22:00 UTC boundary (DST-shifting).
+- Digest: per-year bars/day, implied ticks/day = bars/day x tick size, median min/bar, avg/median range and % of close; cost ratio = spread / avg range (base 0.0002, stress 0.0003 per unit = 2.0/3.0 pips); hourly density on printed hours; Feb-Mar 2026 blowoff/crash metrics; weekend seam drift = reopen - prior close. Timezone: session-open first-bar hour histogram of finest timeframe vs the 21:00/22:00 UTC boundary (DST-shifting).
 - Budget: REPORT.md hard-capped at 15 KB (long lists truncated here; full detail in receipt.json / anomalies.csv). Prices 5dp, percentages 2dp, timestamps full date+time as printed.

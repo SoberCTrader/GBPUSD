@@ -1,6 +1,6 @@
 # GBPUSD Phase II - packaging manifest
 
-Originals verified by md5 at pack time; originals left untouched. Digest: REPORT.md / receipt.json / anomalies.csv (phase2_digest.py). Cost tiers PLACEHOLDER (no live spread supplied): base 0.1, stress 0.3 pips (0.00001/0.00003 per unit), pip=0.0001 - flagged, same convention as EURUSD.
+Originals verified by md5 at pack time; originals left untouched. Digest: REPORT.md / receipt.json / anomalies.csv (phase2_digest.py). Cost tiers from LIVE spread (user: 'usually 2 pips'): base 2.0, stress 3.0 pips (0.0002/0.0003 per unit; stress tier = +1 pip assumption, flagged), pip=0.0001.
 
 | original file | original md5 | bytes | rows | first bar | last bar | .gz md5 | .gz bytes |
 |---|---|---|---|---|---|---|---|

@@ -1,5 +1,5 @@
 {
- "run": "2026-11-27 16:59:13 UTC",
+ "run": "2026-12-04 11:47:03 UTC",
  "tool": "phase2_digest.py",
  "python": "3.12.14",
  "instrument": "GBPUSD",
@@ -28,6 +28,26 @@
    "tick_size": 86400
   },
   {
+   "name": "CCMonthCapture GBPUSD D1 20261113-20261203.csv",
+   "bytes": 875,
+   "md5": "aa8e73a3fd9777bb308817357cc8035b",
+   "rows": 15,
+   "kind": "bar",
+   "first": "2026-11-15 22:00:00",
+   "last": "2026-12-03 22:00:00",
+   "tf": "d1",
+   "claimed": "2026 dates:2026-11-13,2026-12-03",
+   "actual": "2026-11-15 22:00:00 .. 2026-12-03 22:00:00",
+   "symbol": "GBPUSD-consistent",
+   "symbol_note": "median 1.30882 in [1.29377..1.32065]",
+   "header": null,
+   "swapped": false,
+   "delim": ",",
+   "bad_nf_count": 0,
+   "bad_nf": [],
+   "tick_size": 86400
+  },
+  {
    "name": "CCMonthCapture GBPUSD h1 20190523-20261127.csv",
    "bytes": 2618970,
    "md5": "343dc2abbe65c698e9c1e98040cc0409",
@@ -46,6 +66,26 @@
    "bad_nf_count": 0,
    "bad_nf": [],
    "tick_size": 3600
+  },
+  {
+   "name": "CCMonthCapture GBPUSD h4 20261113-20261203.csv",
+   "bytes": 5169,
+   "md5": "23461ccc7e4f34fb155337cec3fd5bbf",
+   "rows": 90,
+   "kind": "bar",
+   "first": "2026-11-13 02:00:00",
+   "last": "2026-12-03 22:00:00",
+   "tf": "h4",
+   "claimed": "2026 dates:2026-11-13,2026-12-03",
+   "actual": "2026-11-13 02:00:00 .. 2026-12-03 22:00:00",
+   "symbol": "GBPUSD-consistent",
+   "symbol_note": "median 1.31058 in [1.29641..1.32329]",
+   "header": null,
+   "swapped": false,
+   "delim": ",",
+   "bad_nf_count": 0,
+   "bad_nf": [],
+   "tick_size": 14400
   },
   {
    "name": "CCMonthCapture GBPUSD t100 20210101-20211231.csv",
@@ -168,6 +208,26 @@
    "tick_size": 100
   },
   {
+   "name": "CCMonthCapture GBPUSD t100 20261113-20261203.csv",
+   "bytes": 697911,
+   "md5": "b4c1d1dc2ba448e81e03f63836cae360",
+   "rows": 12579,
+   "kind": "bar",
+   "first": "2026-11-13 00:00:22",
+   "last": "2026-12-03 23:59:12",
+   "tf": "t100",
+   "claimed": "2026 dates:2026-11-13,2026-12-03",
+   "actual": "2026-11-13 00:00:22 .. 2026-12-03 23:59:12",
+   "symbol": "GBPUSD-consistent",
+   "symbol_note": "median 1.31029 in [1.29529..1.32506]",
+   "header": null,
+   "swapped": false,
+   "delim": ",",
+   "bad_nf_count": 0,
+   "bad_nf": [],
+   "tick_size": 100
+  },
+  {
    "name": "CCMonthCapture GBPUSD t750 20210101-20231231.csv",
    "bytes": 4024079,
    "md5": "e15d2618fa76c3c064f37bbbdc60acd8",
@@ -208,6 +268,26 @@
    "tick_size": 750
   },
   {
+   "name": "CCMonthCapture GBPUSD t750 20261113-20261203.csv",
+   "bytes": 93029,
+   "md5": "681f458f361f3236105532d185e84ffb",
+   "rows": 1677,
+   "kind": "bar",
+   "first": "2026-11-13 00:05:54",
+   "last": "2026-12-03 23:20:52",
+   "tf": "t750",
+   "claimed": "2026 dates:2026-11-13,2026-12-03",
+   "actual": "2026-11-13 00:05:54 .. 2026-12-03 23:20:52",
+   "symbol": "GBPUSD-consistent",
+   "symbol_note": "median 1.31025 in [1.29539..1.32491]",
+   "header": null,
+   "swapped": false,
+   "delim": ",",
+   "bad_nf_count": 0,
+   "bad_nf": [],
+   "tick_size": 750
+  },
+  {
    "name": "GU H4 2020 - now.txt",
    "bytes": 534640,
    "md5": "c86b548c3e5735c9c508e3b33d9ad844",
@@ -231,13 +311,13 @@
  "suspect_files": [],
  "merged": {
   "d1": {
-   "rows": 1793,
+   "rows": 1798,
    "first": "2020-01-01 22:00:00",
-   "last": "2026-11-26 22:00:00",
-   "active_days": 1793,
-   "agree": 0,
-   "overlap": 0,
-   "conflicts": 0
+   "last": "2026-12-03 22:00:00",
+   "active_days": 1798,
+   "agree": 9,
+   "overlap": 10,
+   "conflicts": 1
   },
   "h1": {
    "rows": 46269,
@@ -249,30 +329,30 @@
    "conflicts": 0
   },
   "h4": {
-   "rows": 9151,
+   "rows": 9177,
    "first": "2020-01-13 14:00:00",
-   "last": "2026-11-27 14:00:00",
-   "active_days": 1836,
-   "agree": 0,
-   "overlap": 0,
-   "conflicts": 0
+   "last": "2026-12-03 22:00:00",
+   "active_days": 1841,
+   "agree": 63,
+   "overlap": 64,
+   "conflicts": 1
   },
   "t100": {
-   "rows": 1113952,
+   "rows": 1117520,
    "first": "2021-01-03 22:01:19",
-   "last": "2026-11-27 16:22:16",
-   "active_days": 1844,
-   "agree": 0,
-   "overlap": 0,
+   "last": "2026-12-03 23:59:12",
+   "active_days": 1849,
+   "agree": 9011,
+   "overlap": 9011,
    "conflicts": 0
   },
   "t750": {
-   "rows": 148529,
+   "rows": 149002,
    "first": "2021-01-03 23:22:57",
-   "last": "2026-11-27 16:41:06",
-   "active_days": 1843,
-   "agree": 0,
-   "overlap": 0,
+   "last": "2026-12-03 23:20:52",
+   "active_days": 1848,
+   "agree": 1204,
+   "overlap": 1204,
    "conflicts": 0
   }
  },
@@ -335,7 +415,46 @@
    "wrong_field_count_rows": 0
   }
  },
- "conflicts": [],
+ "conflicts": [
+  {
+   "ts": "2026-11-26 22:00:00",
+   "a": {
+    "file": "CCMonthCapture GBPUSD D1 20200101-20261127.csv",
+    "o": 1.31049,
+    "h": 1.31348,
+    "l": 1.30928,
+    "c": 1.3099,
+    "v": 136231
+   },
+   "b": {
+    "file": "CCMonthCapture GBPUSD D1 20261113-20261203.csv",
+    "o": 1.31049,
+    "h": 1.31348,
+    "l": 1.30915,
+    "c": 1.3093,
+    "v": 163947
+   }
+  },
+  {
+   "ts": "2026-11-27 14:00:00",
+   "a": {
+    "file": "CCMonthCapture GBPUSD h4 20261113-20261203.csv",
+    "o": 1.31201,
+    "h": 1.31219,
+    "l": 1.30939,
+    "c": 1.30991,
+    "v": 38552
+   },
+   "b": {
+    "file": "GU H4 2020 - now.txt",
+    "o": 1.31201,
+    "h": 1.31219,
+    "l": 1.30939,
+    "c": 1.30984,
+    "v": 28586
+   }
+  }
+ ],
  "gaps": [
   {
    "from": "2020-01-02 22:00:00",
@@ -3212,6 +3331,14 @@
   {
    "from": "2026-11-19 22:00:00",
    "to": "2026-11-22 22:00:00",
+   "hours": 72.0,
+   "class": "weekend",
+   "note": "72.0h (Thu->Sun: no Friday bars in this range)",
+   "tf": "d1"
+  },
+  {
+   "from": "2026-11-26 22:00:00",
+   "to": "2026-11-29 22:00:00",
    "hours": 72.0,
    "class": "weekend",
    "note": "72.0h (Thu->Sun: no Friday bars in this range)",
@@ -8850,6 +8977,14 @@
    "tf": "h4"
   },
   {
+   "from": "2026-11-27 18:00:00",
+   "to": "2026-11-29 22:00:00",
+   "hours": 52.0,
+   "class": "weekend",
+   "note": "52.0h (DST-adjusted expected 49h)",
+   "tf": "h4"
+  },
+  {
    "from": "2021-01-08 21:51:56",
    "to": "2021-01-10 22:11:28",
    "hours": 48.33,
@@ -11335,6 +11470,14 @@
    "hours": 48.31,
    "class": "weekend",
    "note": "48.3h (DST-adjusted expected 49h)",
+   "tf": "t100"
+  },
+  {
+   "from": "2026-11-27 21:56:47",
+   "to": "2026-11-29 22:53:52",
+   "hours": 48.95,
+   "class": "weekend",
+   "note": "49.0h (DST-adjusted expected 49h)",
    "tf": "t100"
   },
   {
@@ -13832,11 +13975,19 @@
    "class": "weekend",
    "note": "49.0h (DST-adjusted expected 49h)",
    "tf": "t750"
+  },
+  {
+   "from": "2026-11-27 21:46:05",
+   "to": "2026-11-29 23:02:16",
+   "hours": 49.27,
+   "class": "weekend",
+   "note": "49.3h (DST-adjusted expected 49h)",
+   "tf": "t750"
   }
  ],
  "gap_counts_per_tf": {
   "d1": {
-   "weekend": 355,
+   "weekend": 356,
    "holiday": 5
   },
   "h1": {
@@ -13845,16 +13996,16 @@
    "UNEXPLAINED": 1
   },
   "h4": {
-   "weekend": 305,
+   "weekend": 306,
    "UNEXPLAINED": 1,
    "holiday": 4
   },
   "t100": {
-   "weekend": 307,
+   "weekend": 308,
    "holiday": 4
   },
   "t750": {
-   "weekend": 307,
+   "weekend": 308,
    "holiday": 5
   }
  },
@@ -14212,7 +14363,8 @@
    "2026-10-30",
    "2026-11-06",
    "2026-11-13",
-   "2026-11-20"
+   "2026-11-20",
+   "2026-11-27"
   ],
   "h1": [
    "2022-12-25",
@@ -19808,6 +19960,15 @@
     "tf": "h4"
    },
    {
+    "from": "2026-11-27 18:00:00",
+    "to": "2026-11-29 22:00:00",
+    "prev_close": 1.3093,
+    "reopen": 1.31008,
+    "drift": 0.0008,
+    "drift_pct": 0.0596,
+    "tf": "h4"
+   },
+   {
     "from": "2020-03-13 17:00:00",
     "to": "2020-03-15 21:00:00",
     "prev_close": 1.22732,
@@ -23239,6 +23400,15 @@
     "tf": "t100"
    },
    {
+    "from": "2026-11-27 21:56:47",
+    "to": "2026-11-29 22:53:52",
+    "prev_close": 1.31021,
+    "reopen": 1.3102,
+    "drift": -0.0,
+    "drift_pct": -0.0008,
+    "tf": "t100"
+   },
+   {
     "from": "2021-01-22 21:56:45",
     "to": "2021-01-24 22:12:14",
     "prev_close": 1.36773,
@@ -25869,6 +26039,15 @@
     "tf": "t750"
    },
    {
+    "from": "2026-11-27 21:46:05",
+    "to": "2026-11-29 23:02:16",
+    "prev_close": 1.30984,
+    "reopen": 1.30983,
+    "drift": -0.0,
+    "drift_pct": -0.0008,
+    "tf": "t750"
+   },
+   {
     "from": "2021-01-22 21:35:42",
     "to": "2021-01-24 22:14:17",
     "prev_close": 1.36734,
@@ -26310,18 +26489,18 @@
   "t750": 3
  },
  "cross_validation": [
-  "daily H/L t100 vs d1, printed-day: 1532 days, H match 31 (2.0%), L match 49 (3.2%)",
-  "daily H/L t100 vs d1, session-day: 1533 days, H match 1464 (95.5%), L match 1211 (79.0%)",
-  "daily H/L t100 vs h4, printed-day: 1532 days, H match 186, L match 186",
-  "daily H/L t100 vs h4, session-day: 1276 days, H match 143, L match 60",
-  "daily H/L h4 vs d1, session-day: 1526 days, H match 1153 (75.6%), L match 1077 (70.6%) - h4 grid is offset from the d1 day stamp, both readings reported"
+  "daily H/L t100 vs d1, printed-day: 1537 days, H match 32 (2.1%), L match 49 (3.2%)",
+  "daily H/L t100 vs d1, session-day: 1538 days, H match 1468 (95.4%), L match 1214 (78.9%)",
+  "daily H/L t100 vs h4, printed-day: 1537 days, H match 187, L match 187",
+  "daily H/L t100 vs h4, session-day: 1281 days, H match 145, L match 59",
+  "daily H/L h4 vs d1, session-day: 1530 days, H match 1155 (75.5%), L match 1080 (70.6%) - h4 grid is offset from the d1 day stamp, both readings reported"
  ],
  "phase_sweeps": {},
  "reconciliations": {
   "t100_vs_d1_printed": {
    "mode": "printed",
-   "days_compared": 1532,
-   "high_match": 31,
+   "days_compared": 1537,
+   "high_match": 32,
    "low_match": 49,
    "mismatches": [
     {
@@ -26398,9 +26577,9 @@
   },
   "t100_vs_d1_session": {
    "mode": "session",
-   "days_compared": 1533,
-   "high_match": 1464,
-   "low_match": 1211,
+   "days_compared": 1538,
+   "high_match": 1468,
+   "low_match": 1214,
    "mismatches": [
     {
      "day": "2021-01-10",
@@ -26476,9 +26655,9 @@
   },
   "t100_vs_h4_printed": {
    "mode": "printed",
-   "days_compared": 1532,
-   "high_match": 186,
-   "low_match": 186,
+   "days_compared": 1537,
+   "high_match": 187,
+   "low_match": 187,
    "mismatches": [
     {
      "day": "2022-01-02",
@@ -26554,9 +26733,9 @@
   },
   "t100_vs_h4_session": {
    "mode": "session",
-   "days_compared": 1276,
-   "high_match": 143,
-   "low_match": 60,
+   "days_compared": 1281,
+   "high_match": 145,
+   "low_match": 59,
    "mismatches": [
     {
      "day": "2022-01-02",
@@ -26632,9 +26811,9 @@
   },
   "h4_vs_d1_session": {
    "mode": "session",
-   "days_compared": 1526,
-   "high_match": 1153,
-   "low_match": 1077,
+   "days_compared": 1530,
+   "high_match": 1155,
+   "low_match": 1080,
    "mismatches": [
     {
      "day": "2020-01-12",
@@ -26798,17 +26977,17 @@
     },
     {
      "year": 2026,
-     "bars": 236,
-     "active_days": 236,
+     "bars": 241,
+     "active_days": 241,
      "bars_per_day": 1.0,
      "implied_ticks_per_day": 86400.0,
      "median_min_per_bar": 1440.0,
-     "avg_range_usd": 0.00814,
-     "median_range_usd": 0.00716,
-     "avg_range_pct": 0.61,
+     "avg_range_usd": 0.0081,
+     "median_range_usd": 0.00714,
+     "avg_range_pct": 0.6,
      "median_range_pct": 0.53,
-     "cost_base_pct_of_avg_range": 2.46,
-     "cost_stress_pct_of_avg_range": 3.69
+     "cost_base_pct_of_avg_range": 2.47,
+     "cost_stress_pct_of_avg_range": 3.7
     }
    ],
    "hourly": {
@@ -26835,7 +27014,7 @@
      0,
      0,
      1190,
-     603,
+     608,
      0
     ],
     "dead_hours": [
@@ -26872,7 +27051,7 @@
     ],
     "first_bar_hour_histogram": {
      "21": 1190,
-     "22": 603
+     "22": 608
     }
    },
    "febmar": {
@@ -27136,44 +27315,44 @@
     },
     {
      "year": 2026,
-     "bars": 1415,
-     "active_days": 284,
+     "bars": 1441,
+     "active_days": 289,
      "bars_per_day": 5.0,
-     "implied_ticks_per_day": 71746.0,
+     "implied_ticks_per_day": 71801.0,
      "median_min_per_bar": 240.0,
-     "avg_range_usd": 0.00308,
-     "median_range_usd": 0.00263,
+     "avg_range_usd": 0.00307,
+     "median_range_usd": 0.00262,
      "avg_range_pct": 0.23,
-     "median_range_pct": 0.2,
-     "cost_base_pct_of_avg_range": 6.49,
-     "cost_stress_pct_of_avg_range": 9.73
+     "median_range_pct": 0.19,
+     "cost_base_pct_of_avg_range": 6.52,
+     "cost_stress_pct_of_avg_range": 9.78
     }
    ],
    "hourly": {
     "profile": [
      0,
      1020,
-     505,
+     509,
      0,
      0,
      1020,
-     505,
+     509,
      0,
      0,
      1020,
-     505,
+     509,
      0,
      0,
      1020,
-     506,
+     510,
      0,
      0,
      1020,
-     505,
+     510,
      0,
      0,
      1020,
-     505,
+     510,
      0
     ],
     "dead_hours": [
@@ -27200,10 +27379,10 @@
     ],
     "first_bar_hour_histogram": {
      "1": 1020,
-     "2": 505,
+     "2": 509,
      "14": 1,
      "21": 204,
-     "22": 106
+     "22": 107
     }
    },
    "febmar": {
@@ -27294,45 +27473,45 @@
     },
     {
      "year": 2026,
-     "bars": 202520,
-     "active_days": 284,
+     "bars": 206088,
+     "active_days": 289,
      "bars_per_day": 713.1,
-     "implied_ticks_per_day": 71310.0,
+     "implied_ticks_per_day": 71311.0,
      "median_min_per_bar": 1.33,
      "avg_range_usd": 0.00024,
      "median_range_usd": 0.00021,
      "avg_range_pct": 0.02,
      "median_range_pct": 0.02,
-     "cost_base_pct_of_avg_range": 82.33,
-     "cost_stress_pct_of_avg_range": 123.49
+     "cost_base_pct_of_avg_range": 82.58,
+     "cost_stress_pct_of_avg_range": 123.87
     }
    ],
    "hourly": {
     "profile": [
-     37437,
-     43792,
-     35585,
-     30277,
-     26525,
-     32442,
-     47209,
-     61592,
-     63051,
-     55621,
-     51157,
-     52044,
-     66207,
-     79319,
-     85513,
-     75665,
-     58578,
-     48588,
-     46163,
-     41356,
-     26846,
-     13955,
-     15379,
-     19651
+     37540,
+     43935,
+     35697,
+     30370,
+     26605,
+     32546,
+     47319,
+     61761,
+     63262,
+     55802,
+     51335,
+     52199,
+     66395,
+     79547,
+     85753,
+     75951,
+     58841,
+     48784,
+     46302,
+     41478,
+     26977,
+     14035,
+     15389,
+     19697
     ],
     "dead_hours": [],
     "top_hours": [
@@ -27344,9 +27523,9 @@
      7
     ],
     "first_bar_hour_histogram": {
-     "0": 1533,
+     "0": 1537,
      "21": 198,
-     "22": 110,
+     "22": 111,
      "23": 3
     }
    },
@@ -27438,45 +27617,45 @@
     },
     {
      "year": 2026,
-     "bars": 27005,
-     "active_days": 284,
+     "bars": 27478,
+     "active_days": 289,
      "bars_per_day": 95.1,
-     "implied_ticks_per_day": 71316.0,
+     "implied_ticks_per_day": 71310.0,
      "median_min_per_bar": 10.33,
      "avg_range_usd": 0.00072,
      "median_range_usd": 0.00064,
      "avg_range_pct": 0.05,
      "median_range_pct": 0.05,
-     "cost_base_pct_of_avg_range": 27.69,
-     "cost_stress_pct_of_avg_range": 41.54
+     "cost_base_pct_of_avg_range": 27.78,
+     "cost_stress_pct_of_avg_range": 41.68
     }
    ],
    "hourly": {
     "profile": [
-     5018,
-     5843,
-     4745,
-     4026,
-     3539,
-     4313,
-     6296,
-     8226,
-     8378,
-     7427,
-     6836,
-     6931,
-     8839,
-     10571,
-     11402,
-     10078,
-     7809,
-     6492,
-     6135,
-     5540,
-     3567,
-     1887,
-     2007,
-     2624
+     5030,
+     5863,
+     4761,
+     4038,
+     3549,
+     4328,
+     6310,
+     8248,
+     8407,
+     7451,
+     6860,
+     6951,
+     8863,
+     10603,
+     11434,
+     10116,
+     7842,
+     6518,
+     6153,
+     5557,
+     3584,
+     1897,
+     2009,
+     2630
     ],
     "dead_hours": [],
     "top_hours": [
@@ -27488,12 +27667,12 @@
      7
     ],
     "first_bar_hour_histogram": {
-     "0": 1522,
+     "0": 1526,
      "1": 10,
      "2": 1,
      "21": 119,
      "22": 167,
-     "23": 24
+     "23": 25
     }
    },
    "febmar": {
@@ -27514,14 +27693,14 @@
  "timezone": "UTC: session-open days (first bar after a >6h gap) start at 21:00-23:59 in 100% of cases; the 21/22 split flips with US DST (EDT/EST), matching the 21:00/22:00 UTC session boundary",
  "timezone_timeframe": "t100",
  "first_bar_hour_histogram": {
-  "22": 109,
+  "22": 110,
   "21": 198,
   "23": 3,
   "0": 1
  },
  "readiness": [
   "t500 ABSENT: MA layer not runnable; t500 exports required.",
-  "t100 2021-01-03..2026-11-27: entry layer READY (1113952 bars), but faithful-transpose cells NOT runnable - t500 MA layer absent, t500 exports required.",
+  "t100 2021-01-03..2026-12-03: entry layer READY (1117520 bars), but faithful-transpose cells NOT runnable - t500 MA layer absent, t500 exports required.",
   "not present in this run: t300, t500. t300 would be derivable from t100 (groups of 3, phase calibrated by sweep) if t100 present; t750 from t1 ticks (groups of 750) where tick coverage exists; neither is derivable from a coarser bar file alone.",
   "present extra timeframes enabling cross-validation: t750, h4, d1. NOT present in this run: t300.",
   "No strategy backtest in this run - receipt and digest only; the strategy grid is a separate, later prompt."
